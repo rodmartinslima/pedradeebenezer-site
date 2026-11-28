@@ -1,0 +1,122 @@
+/* Cores do app (lib/app/theme/tokens.dart). Sem fontes externas: o site
+   não faz requisições a terceiros. */
+:root {
+  color-scheme: light dark;
+  --fundo: #F7F1EA;
+  --superficie: #FFFDF9;
+  --borda: #E8DCCD;
+  --texto: #3A2A24;
+  --texto-secundario: #7A6A60;
+  --primaria: #6B2737;
+  --serif: "Lora", Georgia, "Times New Roman", serif;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fundo: #1C1416;
+    --superficie: #281D20;
+    --borda: #3A2C30;
+    --texto: #EFE6DF;
+    --texto-secundario: #A8968E;
+    --primaria: #C98A95;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--fundo);
+  color: var(--texto);
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  -webkit-text-size-adjust: 100%;
+}
+
+main {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 2.5rem 1rem 4rem;
+}
+
+h1, h2 {
+  font-family: var(--serif);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+h1 { font-size: 2rem; margin: 0 0 0.5rem; }
+h2 { font-size: 1.375rem; margin: 2.5rem 0 0.75rem; }
+
+a { color: var(--primaria); text-underline-offset: 0.15em; }
+
+.secundario { color: var(--texto-secundario); }
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+  text-decoration: none;
+  color: var(--texto);
+  font-family: var(--serif);
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.marca img { width: 2.5rem; height: 2.5rem; border-radius: 22%; }
+
+.resumo {
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: 1rem;
+  padding: 0.5rem 1.25rem;
+}
+
+ul { padding-left: 1.25rem; }
+li { margin: 0.35rem 0; }
+
+.tabela { overflow-x: auto; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.975rem;
+}
+
+th, td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid var(--borda);
+}
+
+th { font-weight: 600; }
+
+code {
+  font-size: 0.925em;
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: 0.3rem;
+  padding: 0.05rem 0.3rem;
+}
+
+footer {
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--borda);
+  font-size: 0.925rem;
+}
+
+.inicio {
+  text-align: center;
+  padding-top: 4rem;
+}
+
+.inicio img { width: 6rem; height: 6rem; border-radius: 22%; }
+.inicio h1 { margin-top: 1rem; }
+.inicio .lema { font-family: var(--serif); font-size: 1.25rem; margin: 0 0 1.5rem; }
+.inicio p { max-width: 32rem; margin-left: auto; margin-right: auto; }
+.inicio nav { margin-top: 2rem; display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap; }
